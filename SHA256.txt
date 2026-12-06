@@ -1,8 +1,0 @@
-b129835675e6d2994dd0cf37dd60ae91cbb31ed5eb7f51c77f30d1ea7f43d478  Geburtstage-1.0.0.0-x64.msix
-2e0f7b6efaf722581331bf3faf80182fe0a21e79a6e5bcee5cf4aee048d037e0  Geburtstage-Portable-1.0.0.exe
-b3fe2f34a89f9959f72969777d1a5b5e2e98fb9951dff538dbd19c4bf9544000  Geburtstage-Screenshots-1.0.0.zip
-b4ab88db7bfe276627a3714bc2e5290ff8cd2d1b484887c5339f3b560cff0b1c  Geburtstage-Setup-1.0.0.exe
-7e63acd72ae85273448f16eaaf64bb5330aa132a404a323870de1fc2000517ed  Geburtstage-Studio-Portable-1.0.0.exe
-646f75a2ac5a3dd626e5d8281c458f6bc7ad55f9cfc10125a5f1ef725b961c11  Geburtstage-Studio-Setup-1.0.0.exe
-d4a89c03df9b2f00b15f3ab4b016e253de80ddcfbaa40eabc0fdf82d75f7485e  Geburtstage-Windows-Quellcode-1.0.0.zip
-94174ae1e26d7e1a63866b2bb6dcd0fcc86d067368cd8ffd26663340515d791d  Microsoft-Store-Unterlagen-1.0.0.zip
