@@ -1,0 +1,24 @@
+<de-DE>
+Neu: Rettungs Assistent „Was ist passiert?“ führt dich in 2 bis 3 Fragen zum richtigen Werkzeug, mit Schritten und Sicherheitshinweis. Rettungs Verlauf mit Monatsdiagramm, Summen und allen Einträgen. Schnelleinstellungs Kachel „Papierkorb“ und Startbildschirm Widget, das zeigt, wann die nächste Datei endgültig gelöscht wird. Dazu ein automatischer Layout Check für Handy und Tablet.
+</de-DE>
+<en-US>
+New: recovery assistant “What happened?” leads you to the right tool in 2 or 3 questions, with steps and a safety tip. Recovery history with monthly chart, totals and all entries. Quick settings tile “Trash” and a home screen widget that shows when the next file is deleted for good. Plus an automatic layout check for phone and tablet.
+</en-US>
+<es-ES>
+Nuevo: asistente «¿Qué ha pasado?» te lleva a la herramienta adecuada en 2 o 3 preguntas, con pasos y un consejo de seguridad. Historial de rescates con gráfico mensual, totales y entradas. Mosaico «Papelera» en ajustes rápidos y widget que muestra cuándo se borra el siguiente archivo. Además, comprobación automática del diseño para móvil y tableta.
+</es-ES>
+<fr-FR>
+Nouveau : l'assistant « Que s'est-il passé ? » vous mène au bon outil en 2 ou 3 questions, avec étapes et conseil de sécurité. Historique des récupérations avec graphique mensuel, totaux et entrées. Vignette « Corbeille » et widget d'accueil indiquant quand le prochain fichier sera supprimé. Et un contrôle automatique de la mise en page pour téléphone et tablette.
+</fr-FR>
+<it-IT>
+Novità: l'assistente «Cosa è successo?» ti porta allo strumento giusto in 2 o 3 domande, con passi e consiglio di sicurezza. Cronologia dei recuperi con grafico mensile, totali e voci. Riquadro «Cestino» nelle impostazioni rapide e widget che mostra quando il prossimo file verrà eliminato. In più un controllo automatico del layout per telefono e tablet.
+</it-IT>
+<nl-NL>
+Nieuw: herstelassistent ‘Wat is er gebeurd?’ brengt je in 2 of 3 vragen naar het juiste hulpmiddel, met stappen en veiligheidstip. Herstelgeschiedenis met maandgrafiek, totalen en items. Snelle instellingen tegel ‘Prullenbak’ en startschermwidget die toont wanneer het volgende bestand definitief verdwijnt. Plus een automatische layoutcontrole voor telefoon en tablet.
+</nl-NL>
+<pl-PL>
+Nowość: asystent „Co się stało?” w 2 lub 3 pytaniach prowadzi do właściwego narzędzia, z krokami i wskazówką bezpieczeństwa. Historia odzyskiwania z wykresem miesięcznym, sumami i wpisami. Kafelek „Kosz” w szybkich ustawieniach i widżet pokazujący, kiedy następny plik zostanie trwale usunięty. Do tego automatyczna kontrola układu dla telefonu i tabletu.
+</pl-PL>
+<pt-PT>
+Novo: o assistente «O que aconteceu?» leva-o à ferramenta certa em 2 ou 3 perguntas, com passos e dica de segurança. Histórico de recuperações com gráfico mensal, totais e entradas. Mosaico «Lixo» nas definições rápidas e widget que mostra quando o próximo ficheiro é apagado de vez. E uma verificação automática do layout para telemóvel e tablet.
+</pt-PT>
