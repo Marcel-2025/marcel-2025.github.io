@@ -1,0 +1,6 @@
+6dd6d5f738089063d78f8d86636b6cc65a1f1ee8829c15735b61c59fa4aef926  Geburtstage-Portable-1.0.4.exe
+9fcf439bdf2644c1ce12c3b564b03cdbc26998e67184e534ec676adf638f8584  Geburtstage-Setup-1.0.4.exe
+52c03b43b09d0f94bd99e007e246cff221723b8c791f60ef4a4bb67c3c644fd9  Geburtstage-Studio-Portable-1.0.4.exe
+15d7d3311eec3164fd58baf9f7cb0313e8f73dc054353d07cc2805ce0bb47c15  Geburtstage-Studio-Setup-1.0.4.exe
+9832d0300ba0538bed46b96b21dc95b2723508f40f8a4df612569a1cd3a306f6  Geburtstage-1.0.4.0-x64.msix
+29c12116ab499c14420d9ad76accf228497ae6fed0ca4bb266d36bb40f7582b6  Geburtstage-Windows-1.0.4-Quellcode.zip
