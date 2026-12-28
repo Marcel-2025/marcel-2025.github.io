@@ -80,3 +80,18 @@ h1 span{background:linear-gradient(90deg,#41b8ff,#55e3b1);-webkit-background-cli
 .legal-main{padding:78px 0 90px}.legal-shell{display:grid;grid-template-columns:260px minmax(0,760px);justify-content:center;gap:70px}.legal-aside{position:sticky;top:120px;align-self:start}.legal-aside h1{font-size:2.8rem;line-height:1;margin:10px 0}.legal-aside p{color:var(--muted)}.legal-content{color:#d7e5ef}.legal-content h2{color:#fff;font-size:1.45rem;margin:46px 0 12px}.legal-content p,.legal-content li{color:#b7c9d6}.legal-content a{color:#77dfc1;text-decoration:underline}.legal-content ul{padding-left:1.25rem}.legal-intro,.legal-warning{border:1px solid var(--line);border-radius:20px;padding:22px 24px;background:rgba(255,255,255,.04)}.legal-intro strong{color:#73e6c0}.legal-warning{margin-top:54px;border-color:rgba(255,199,108,.25);background:rgba(255,199,108,.05)}.legal-warning strong{color:#ffd48d}.legal-hint{padding:12px 14px;border-radius:12px;background:rgba(41,169,255,.07);font-size:.9rem}
 @media(max-width:950px){.nav-toggle{display:block}.nav-links{position:absolute;left:20px;right:20px;top:75px;display:none;flex-direction:column;align-items:stretch;padding:18px;border:1px solid var(--line);border-radius:18px;background:#0a1723}.nav-links.open{display:flex}.hero-grid,.privacy-grid,.science-card{grid-template-columns:1fr}.hero{padding-top:50px}.hero-visual{min-height:560px}.hero-phone{max-height:560px}.floating-card-a{left:2%}.floating-card-b{right:2%}.feature-grid{grid-template-columns:repeat(2,1fr)}.screens-grid{grid-template-columns:repeat(2,1fr)}.screens-grid .screen-card:last-child{grid-column:1/-1;max-width:48%;justify-self:center}.stats-grid{grid-template-columns:repeat(2,1fr)}.science-note{border-left:0;border-top:1px solid var(--line);padding:26px 0 0}.cta-card{grid-template-columns:auto 1fr}.cta-card .btn{grid-column:1/-1}.legal-shell{grid-template-columns:1fr;gap:20px}.legal-aside{position:static}.legal-nav{display:flex;position:static;padding:0;border:0;background:none}.legal-nav a{display:block}}
 @media(max-width:640px){.container{width:min(calc(100% - 28px),var(--container))}.hero{min-height:auto}.hero-grid{gap:20px}h1{font-size:3.3rem}.hero-visual{min-height:490px}.hero-phone{max-height:500px}.floating-card{display:none}.stats-grid{grid-template-columns:1fr 1fr;gap:18px}.section{padding:78px 0}.feature-grid,.screens-grid{grid-template-columns:1fr}.screens-grid .screen-card:last-child{grid-column:auto;max-width:none}.privacy-grid{gap:36px}.science-card{padding:28px}.cta-card{grid-template-columns:1fr;text-align:left}.cta-card img{width:76px;height:76px}.footer-grid,.footer-bottom{flex-direction:column}.footer-links{flex-direction:column}.legal-main{padding-top:46px}.legal-content h2{margin-top:36px}}
+/* >>> Volle Breite am PC (Regel von Marcel): kein max-width um den Inhalt */
+@media (min-width:1200px){
+:root{--rand:clamp(26px,3vw,96px)}
+html,body{overflow-x:clip!important}
+.faq,.faq-list,.faq-items{max-width:none!important}
+.container{width:calc(100% - 2*var(--rand))!important;max-width:none!important}
+.container .container{width:auto!important}
+.cta-card{grid-template-columns:auto 1fr auto auto!important}
+}
+@media (min-width:1700px){.container{zoom:1.12}.container .container{zoom:1}}
+@media (min-width:1880px){.container{zoom:1.2}.container .container{zoom:1}}
+@media (min-width:2300px){.container{zoom:1.42}.container .container{zoom:1}}
+@media (min-width:2540px){.container{zoom:1.56}.container .container{zoom:1}}
+@media (min-width:3400px){.container{zoom:2.05}.container .container{zoom:1}}
+/* <<< Volle Breite */

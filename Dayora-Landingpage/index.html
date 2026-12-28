@@ -15,6 +15,21 @@ html[data-theme=light]{--bg:#f9f5eb;--bg2:#f4efe3;--panel:#fffaf3;--panel2:#fff8
 @media(max-width:560px){.hero h1{font-size:44px;letter-spacing:-2.4px}.hero p{font-size:16px}.hero-art{min-height:320px}.mock-device{width:500px;max-width:110%;transform:none;animation:none}.screen-frame .screen{grid-template-columns:74px 1fr;min-height:260px}.mock-side{padding:10px 5px}.mock-main{padding:11px}.side-line{font-size:7px;padding:6px 4px}.mock-logo{font-size:9px;margin-bottom:17px}.mock-logo img{width:16px}.mock-top b{font-size:10px}.mock-top{font-size:7px}.mock-stats{gap:5px;margin-top:9px}.mock-card{padding:8px;border-radius:7px}.mock-card strong{font-size:12px}.mock-card small{font-size:7px}.mock-card .mini{font-size:7px}.mock-sun{height:115px}.mock-sun .sun{width:45px;height:45px}.mock-footer{font-size:7px}.floating-tag{padding:8px;right:-8px;top:-9px}.floating-tag b{font-size:11px}.floating-tag small{font-size:7px}.float-bottom{bottom:-19px;right:12px}.feature-grid,.recipe-grid,.gallery,.timeline{grid-template-columns:1fr}.feature-card{min-height:0}.sim-wrap{padding:18px}.sim-visual{min-height:300px}.section{padding:64px 0}.section h2{letter-spacing:-1.6px}.cta{padding:27px}.cta h2{font-size:31px}.foot-content{align-items:flex-start;flex-direction:column}.footer a{margin:0 15px 0 0}.trustline{gap:10px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 </style>
+<style id="volle-breite">/* >>> Volle Breite am PC (Regel von Marcel): kein max-width um den Inhalt */
+@media (min-width:1200px){
+:root{--rand:clamp(26px,3vw,96px)}
+html,body{overflow-x:clip!important}
+.faq,.faq-list,.faq-items{max-width:none!important}
+.container{width:calc(100% - 2*var(--rand))!important;max-width:none!important}
+.container .container{width:auto!important}
+.mock-device{margin-right:0!important;max-width:100%!important}.floating-tag:not(.float-bottom){right:0!important;top:-26px!important}
+}
+@media (min-width:1700px){.container{zoom:1.12}.container .container{zoom:1}}
+@media (min-width:1880px){.container{zoom:1.2}.container .container{zoom:1}}
+@media (min-width:2300px){.container{zoom:1.42}.container .container{zoom:1}}
+@media (min-width:2540px){.container{zoom:1.56}.container .container{zoom:1}}
+@media (min-width:3400px){.container{zoom:2.05}.container .container{zoom:1}}
+/* <<< Volle Breite */</style>
 </head>
 <body>
 <header class="topbar"><div class="container nav"><a class="brand" href="#start" aria-label="Dayora Start"><img src="assets/dayora-icon.png" alt="Dayora Icon"/><span>Day<span>ora</span></span></a><nav class="navlinks" aria-label="Hauptnavigation"><a href="#funktionen">Funktionen</a><a href="#jahreszeiten">Jahreszeiten</a><a href="#simulator">Tageslicht-Demo</a><a href="#vorschau">Vorschau</a><a href="#rezepte">Routinen & Rezepte</a><a href="#roadmap">Roadmap</a></nav><div class="navright"><button class="iconbtn" id="themeToggle" aria-label="Farbschema wechseln" title="Farbschema wechseln">☼</button><a href="app-preview.html" class="btn desktop-cta">App-Vorschau ansehen ↗</a><button class="iconbtn hamb" id="menuToggle" aria-label="Menü öffnen">☰</button></div></div></header>

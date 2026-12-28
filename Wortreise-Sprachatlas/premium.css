@@ -2,3 +2,17 @@
 .language-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:28px 18px;margin-top:38px}.language-grid>div{text-align:center;font-size:12px}.language-icon{display:block;width:80px;height:80px;margin:0 auto 12px;border-radius:20px;background-image:url('assets/language-icons.png');background-size:400% 400%;box-shadow:0 10px 20px #163b3720}@media(max-width:800px){.language-grid{grid-template-columns:repeat(4,1fr);gap:22px 8px}.language-icon{width:65px;height:65px;border-radius:16px}.language-grid>div{font-size:10px}}
 
 footer div{flex-wrap:wrap;row-gap:10px}
+/* >>> Volle Breite am PC (Regel von Marcel): kein max-width um den Inhalt */
+@media (min-width:1200px){
+:root{--rand:clamp(26px,3vw,96px)}
+html,body{overflow-x:clip!important}
+.faq,.faq-list,.faq-items{max-width:none!important}
+.wrap{width:calc(100% - 2*var(--rand))!important;max-width:none!important}
+.wrap .wrap{width:auto!important}
+}
+@media (min-width:1700px){.wrap{zoom:1.12}.wrap .wrap{zoom:1}}
+@media (min-width:1880px){.wrap{zoom:1.2}.wrap .wrap{zoom:1}}
+@media (min-width:2300px){.wrap{zoom:1.42}.wrap .wrap{zoom:1}}
+@media (min-width:2540px){.wrap{zoom:1.56}.wrap .wrap{zoom:1}}
+@media (min-width:3400px){.wrap{zoom:2.05}.wrap .wrap{zoom:1}}
+/* <<< Volle Breite */

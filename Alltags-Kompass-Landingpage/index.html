@@ -30,6 +30,20 @@
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
   </style>
   <link rel="stylesheet" href="assets/premium-theme.css">
+<style id="volle-breite">/* >>> Volle Breite am PC (Regel von Marcel): kein max-width um den Inhalt */
+@media (min-width:1200px){
+:root{--rand:clamp(26px,3vw,96px)}
+html,body{overflow-x:clip!important}
+.faq,.faq-list,.faq-items{max-width:none!important}
+.container{width:calc(100% - 2*var(--rand))!important;max-width:none!important}
+.container .container{width:auto!important}
+}
+@media (min-width:1700px){.container{zoom:1.12}.container .container{zoom:1}}
+@media (min-width:1880px){.container{zoom:1.2}.container .container{zoom:1}}
+@media (min-width:2300px){.container{zoom:1.42}.container .container{zoom:1}}
+@media (min-width:2540px){.container{zoom:1.56}.container .container{zoom:1}}
+@media (min-width:3400px){.container{zoom:2.05}.container .container{zoom:1}}
+/* <<< Volle Breite */</style>
 </head>
 <body>
 <a href="#main" class="skip">Zum Inhalt springen</a>

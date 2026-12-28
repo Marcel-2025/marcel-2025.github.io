@@ -5,3 +5,17 @@
 @media(max-width:800px){.nav-toggle{display:grid;place-items:center}.nav-menu{position:absolute;top:80px;left:0;right:0;background:#fff5e5;border-bottom:1px solid #dec2a0;box-shadow:0 15px 28px #4526191d;padding:22px 25px;display:none;flex-direction:column;align-items:stretch;gap:17px}.nav-menu.is-open{display:flex}.nav-menu>.btn{align-self:flex-start}.hero-inner{grid-template-columns:1fr;padding:44px 31px 30px}.hero-copy h1{max-width:680px}.hero-visual{min-height:380px;margin-top:25px}.hero-screen{width:210px;height:auto}.hero-icon{width:82px;left:19%;top:8%}.float-note{right:12%;bottom:8%;width:170px}.stats{grid-template-columns:repeat(2,1fr)}.design-panel,.premium-wrap{grid-template-columns:1fr}.legal-grid{grid-template-columns:1fr}.legal-toc{position:static;display:flex;flex-wrap:wrap;gap:0}.legal-toc h3{width:100%}.legal-toc a{padding:6px 9px}.footer-grid{flex-direction:column}}
 @media(max-width:550px){.container{padding-inline:16px}.section{padding-block:65px}.section-heading{margin-bottom:25px}.hero{padding-top:15px}.hero-inner{padding:34px 23px 25px;border-radius:24px}.hero-inner:after{inset:8px;border-radius:18px}.hero-copy h1{font-size:clamp(2.7rem,12vw,4rem)}.hero-actions{flex-direction:column;align-items:stretch}.hero-actions .btn{white-space:normal}.hero-visual{min-height:385px}.hero-screen{width:210px}.hero-icon{left:0}.float-note{right:-4%;width:155px;font-size:.78rem}.stats{gap:9px}.stat{padding:15px 14px}.stat strong{font-size:1.35rem}.stat small{font-size:.72rem}.feature-grid{grid-template-columns:1fr;gap:12px}.feature{padding:23px}.feature h3{font-size:1.2rem}.design-panel,.premium-wrap{padding:28px 20px;gap:23px}.sample-desk{padding:18px}.sample-paper{padding:17px}.section-header-row{align-items:center}.showcase-actions{gap:5px}.circle-btn{width:38px;height:38px}.shot-card{flex-basis:250px}.legal-hero{padding-top:45px}.legal-body{padding:27px 20px}.legal-body h2{font-size:1.25rem}.legal-toc{padding:13px}.final-cta{padding:40px 18px}.footer{margin-top:60px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+/* >>> Volle Breite am PC (Regel von Marcel): kein max-width um den Inhalt */
+@media (min-width:1200px){
+:root{--rand:clamp(26px,3vw,96px)}
+html,body{overflow-x:clip!important}
+.faq,.faq-list,.faq-items{max-width:none!important}
+.container{max-width:none!important;width:auto!important;padding-inline:var(--rand)!important}
+.container .container{padding-inline:0!important}
+}
+@media (min-width:1700px){.container>*{zoom:1.12}.container>* .container>*{zoom:1}}
+@media (min-width:1880px){.container>*{zoom:1.2}.container>* .container>*{zoom:1}}
+@media (min-width:2300px){.container>*{zoom:1.42}.container>* .container>*{zoom:1}}
+@media (min-width:2540px){.container>*{zoom:1.56}.container>* .container>*{zoom:1}}
+@media (min-width:3400px){.container>*{zoom:2.05}.container>* .container>*{zoom:1}}
+/* <<< Volle Breite */

@@ -3,3 +3,18 @@
 @media(max-width:720px){.shell{width:min(100% - 32px,560px)}.navwrap{height:68px}.nav-cta{display:none}.menu-button{display:block;margin-left:auto;background:#1e173e;border:1px solid #5a427b;color:#fff;border-radius:9px;padding:7px 12px;font-size:22px}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:#111329;flex-direction:column;align-items:stretch;gap:0;padding:10px 19px;border-bottom:1px solid #654b82}.nav-links.open{display:flex}.nav-links a{padding:14px 8px;border-bottom:1px solid #302946}.hero{display:flex;flex-direction:column;padding-top:42px;padding-bottom:65px;min-height:0}.hero-copy{width:100%}.hero h1{font-size:clamp(58px,12vw,88px);letter-spacing:-4px}.hero-tagline{font-size:20px}.lead{font-size:15px}.hero-trust{gap:10px;font-size:11px}.hero-art{height:520px;width:min(100%,500px);margin-top:10px}.phone-front{width:225px;height:405px;left:6%;top:76px}.phone-middle{width:230px;height:430px;right:8%;top:45px}.phone-back{width:195px;height:350px;right:0;top:114px}.section{padding-top:72px;padding-bottom:68px}.section-heading{display:block}.section-heading>p{max-width:unset;margin-top:22px}.section h2{font-size:37px}.feature-grid{grid-template-columns:1fr}.feature-card.featured-feature{grid-column:auto;display:block}.featured-feature img{margin-top:20px;width:100%;max-height:240px;object-fit:cover}.strip-grid{grid-template-columns:repeat(3,1fr);gap:0}.strip-grid>div{padding:8px 0}.strip-grid b{font-size:11px}.strip-grid small{font-size:10px}.screenshot-track{gap:13px}.shot{flex-basis:166px}.icon-showcase{display:block}.icon-stage{max-width:350px;margin:auto auto 22px}.icon-options{gap:10px}.icon-choice{grid-template-columns:60px 1fr;padding:10px;column-gap:8px}.icon-choice img{width:60px;height:60px}.icon-choice strong{font-size:12px}.icon-choice small{font-size:11px;margin-top:-10px}.premium-layout{grid-template-columns:1fr}.premium-panel{margin-top:28px}.privacy-teaser{display:block;padding:25px;margin-top:55px}.privacy-icon{width:70px;min-width:0;height:70px;font-size:52px;margin-bottom:22px}.artist-card{grid-template-columns:1fr;gap:18px}.artist-card img{width:100%;height:190px}.footer-grid{display:block}.footer p{margin:18px 0}.footer-links{flex-wrap:wrap}.legal-main{padding-top:25px}.legal-main h1{font-size:43px}}
 @media(max-width:420px){.hero-art{height:440px}.phone-front{width:205px;height:355px;top:65px;left:0}.phone-middle{width:205px;height:375px;right:2%;top:34px}.phone-back{width:172px;height:315px;right:-2%;top:92px}.hero-trust{gap:8px}.hero-trust span{font-size:10px}.strip-grid{grid-template-columns:repeat(2,1fr)}.icon-options{grid-template-columns:1fr 1fr}.icon-choice{display:block;text-align:center}.icon-choice img{width:70px;height:70px;margin:auto auto 10px}.icon-choice strong,.icon-choice small{display:block;margin:5px 0}.plans{gap:5px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+/* >>> Volle Breite am PC (Regel von Marcel): kein max-width um den Inhalt */
+@media (min-width:1200px){
+:root{--rand:clamp(26px,3vw,96px)}
+html,body{overflow-x:clip!important}
+.faq,.faq-list,.faq-items{max-width:none!important}
+.shell{width:calc(100% - 2*var(--rand))!important;max-width:none!important}
+.shell .shell{width:auto!important}
+.feature-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+@media (min-width:1700px){.shell{zoom:1.12}.shell .shell{zoom:1}}
+@media (min-width:1880px){.shell{zoom:1.2}.shell .shell{zoom:1}}
+@media (min-width:2300px){.shell{zoom:1.42}.shell .shell{zoom:1}}
+@media (min-width:2540px){.shell{zoom:1.56}.shell .shell{zoom:1}}
+@media (min-width:3400px){.shell{zoom:2.05}.shell .shell{zoom:1}}
+/* <<< Volle Breite */

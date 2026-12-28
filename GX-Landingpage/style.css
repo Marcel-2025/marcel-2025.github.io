@@ -9,3 +9,18 @@ footer .legal-links{display:block;flex-basis:100%;font-size:13px;line-height:1.8
 footer .legal-links a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 
 .glow-section .gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.icons-title{margin:56px 0 6px;font-size:clamp(24px,3vw,34px)}.icons-note{color:var(--muted);margin:0 0 22px}.icon-strip{display:flex;flex-wrap:wrap;gap:18px}.icon-strip .ic{margin:0;text-align:center;width:92px}.icon-strip img{width:80px;height:80px;border-radius:20px;box-shadow:0 8px 22px #00000035,0 0 18px #3fb6ff30;transition:transform .2s}.icon-strip img:hover{transform:translateY(-4px) scale(1.05)}.icon-strip figcaption{font-size:12px;color:var(--muted);margin-top:8px}@media(max-width:900px){.glow-section .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.glow-section .gallery{grid-template-columns:1fr}.icon-strip{gap:12px}.icon-strip .ic{width:72px}.icon-strip img{width:64px;height:64px;border-radius:16px}}
+/* >>> Volle Breite am PC (Regel von Marcel): kein max-width um den Inhalt */
+@media (min-width:1200px){
+:root{--rand:clamp(26px,3vw,96px)}
+html,body{overflow-x:clip!important}
+.faq,.faq-list,.faq-items{max-width:none!important}
+header,.hero,.section,footer{max-width:none!important;width:auto!important;padding-inline:var(--rand)!important}
+header header,header .hero,header .section,header footer,.hero header,.hero .hero,.hero .section,.hero footer,.section header,.section .hero,.section .section,.section footer,footer header,footer .hero,footer .section,footer footer{padding-inline:0!important}
+.gallery{grid-template-columns:repeat(4,minmax(0,1fr))!important}.gallery>:first-child{grid-column:span 2;grid-row:span 2}
+}
+@media (min-width:1700px){header>*,.hero>*,.section>*,footer>*{zoom:1.12}header>* header>*,header>* .hero>*,header>* .section>*,header>* footer>*,.hero>* header>*,.hero>* .hero>*,.hero>* .section>*,.hero>* footer>*,.section>* header>*,.section>* .hero>*,.section>* .section>*,.section>* footer>*,footer>* header>*,footer>* .hero>*,footer>* .section>*,footer>* footer>*{zoom:1}}
+@media (min-width:1880px){header>*,.hero>*,.section>*,footer>*{zoom:1.2}header>* header>*,header>* .hero>*,header>* .section>*,header>* footer>*,.hero>* header>*,.hero>* .hero>*,.hero>* .section>*,.hero>* footer>*,.section>* header>*,.section>* .hero>*,.section>* .section>*,.section>* footer>*,footer>* header>*,footer>* .hero>*,footer>* .section>*,footer>* footer>*{zoom:1}}
+@media (min-width:2300px){header>*,.hero>*,.section>*,footer>*{zoom:1.42}header>* header>*,header>* .hero>*,header>* .section>*,header>* footer>*,.hero>* header>*,.hero>* .hero>*,.hero>* .section>*,.hero>* footer>*,.section>* header>*,.section>* .hero>*,.section>* .section>*,.section>* footer>*,footer>* header>*,footer>* .hero>*,footer>* .section>*,footer>* footer>*{zoom:1}}
+@media (min-width:2540px){header>*,.hero>*,.section>*,footer>*{zoom:1.56}header>* header>*,header>* .hero>*,header>* .section>*,header>* footer>*,.hero>* header>*,.hero>* .hero>*,.hero>* .section>*,.hero>* footer>*,.section>* header>*,.section>* .hero>*,.section>* .section>*,.section>* footer>*,footer>* header>*,footer>* .hero>*,footer>* .section>*,footer>* footer>*{zoom:1}}
+@media (min-width:3400px){header>*,.hero>*,.section>*,footer>*{zoom:2.05}header>* header>*,header>* .hero>*,header>* .section>*,header>* footer>*,.hero>* header>*,.hero>* .hero>*,.hero>* .section>*,.hero>* footer>*,.section>* header>*,.section>* .hero>*,.section>* .section>*,.section>* footer>*,footer>* header>*,footer>* .hero>*,footer>* .section>*,footer>* footer>*{zoom:1}}
+/* <<< Volle Breite */

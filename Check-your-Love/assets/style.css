@@ -241,3 +241,17 @@ footer a:hover { color: var(--text); }
 
 /* Platzhalter, die vor der Veröffentlichung ersetzt werden müssen */
 .todo { background: #ffe066; color: #3a2a00; padding: 1px 6px; border-radius: 6px; font-weight: 700; }
+/* >>> Volle Breite am PC (Regel von Marcel): kein max-width um den Inhalt */
+@media (min-width:1200px){
+:root{--rand:clamp(26px,3vw,96px)}
+html,body{overflow-x:clip!important}
+.faq,.faq-list,.faq-items{max-width:none!important}
+.wrap{width:calc(100% - 2*var(--rand))!important;max-width:none!important}
+.wrap .wrap{width:auto!important}
+}
+@media (min-width:1700px){.wrap{zoom:1.12}.wrap .wrap{zoom:1}}
+@media (min-width:1880px){.wrap{zoom:1.2}.wrap .wrap{zoom:1}}
+@media (min-width:2300px){.wrap{zoom:1.42}.wrap .wrap{zoom:1}}
+@media (min-width:2540px){.wrap{zoom:1.56}.wrap .wrap{zoom:1}}
+@media (min-width:3400px){.wrap{zoom:2.05}.wrap .wrap{zoom:1}}
+/* <<< Volle Breite */

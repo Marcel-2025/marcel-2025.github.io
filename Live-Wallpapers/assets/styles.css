@@ -341,3 +341,17 @@ body[data-active-season="autumn"] .scene-hero .season-particle,body[data-active-
 .scene-hero .experience-heading h1 em,.scene-title{filter:drop-shadow(0 2px 6px rgba(0,0,0,.75)) drop-shadow(0 0 18px rgba(0,0,0,.45))}
 .scene-hero .experience-heading p,.scene-desc{text-shadow:0 1px 2px #000,0 2px 12px rgba(0,0,0,.85)!important}
 .scene-features{background:rgba(10,8,26,.48);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:12px 6px;backdrop-filter:blur(6px)}
+/* >>> Volle Breite am PC (Regel von Marcel): kein max-width um den Inhalt */
+@media (min-width:1200px){
+:root{--rand:clamp(26px,3vw,96px)}
+html,body{overflow-x:clip!important}
+.faq,.faq-list,.faq-items{max-width:none!important}
+.container{width:calc(100% - 2*var(--rand))!important;max-width:none!important}
+.container .container{width:auto!important}
+}
+@media (min-width:1700px){.container{zoom:1.12}.container .container{zoom:1}}
+@media (min-width:1880px){.container{zoom:1.2}.container .container{zoom:1}}
+@media (min-width:2300px){.container{zoom:1.42}.container .container{zoom:1}}
+@media (min-width:2540px){.container{zoom:1.56}.container .container{zoom:1}}
+@media (min-width:3400px){.container{zoom:2.05}.container .container{zoom:1}}
+/* <<< Volle Breite */
